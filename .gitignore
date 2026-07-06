@@ -1,0 +1,6 @@
+/.gigacode
+/node_modules
+/.vscode
+/dist
+/build
+/coverage
