@@ -1,2 +1,2 @@
 import './styles.css';
-document.body.innerHTML = 'Привет, мир!';
+document.body.innerHTML = 'Привет,';

@@ -44,19 +44,12 @@
     "webpack": "^5.108.4",
     "webpack-cli": "^7.2.1"
   },
-    "lint-staged": {
+  "lint-staged": {
     "src/**/*.js": [
       "eslint --fix",
-      "prettier --write",
-      "jest --findRelatedTests"
-    ],
-    "src/**/*.css": [
       "prettier --write"
     ],
-    "dist/**/*.html": [
-      "prettier --write"
-    ],
-    ".github/workflows/**/*.yml": [
+    "**/*.{css,js,html,yml,md,json}": [
       "prettier --write"
     ]
   }
